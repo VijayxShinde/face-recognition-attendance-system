@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+data/
+Attendance_csv/
+classifier.xml
+today.csv
