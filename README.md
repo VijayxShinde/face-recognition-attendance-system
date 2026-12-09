@@ -1,6 +1,6 @@
 ## Certificate
 
-[View my 3rd Place IdeaSpark certificate](3rd_place_IdeaSpark.pdf)
+3rd_place_IdeaSpark.pdf
 
 ---
 
