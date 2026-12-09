@@ -1,6 +1,6 @@
 ## Certificate
 
-3rd_place_IdeaSpark.pdf
+[3rd_place_IdeaSpark.pdf](https://github.com/VijayxShinde/face-recognition-attendance-system/blob/main/3rd_place_IdeaSpark.pdf)
 
 ---
 
